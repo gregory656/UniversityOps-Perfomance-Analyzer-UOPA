@@ -1,0 +1,16 @@
+- [x] Create model/Student.java
+- [x] Create model/Subject.java
+- [x] Create util/GradeCalculator.java
+- [x] Create util/Finance.java
+- [x] Create util/DataStore.java
+- [x] Create main/Main.java
+- [ ] Create README.md
+=======
+- [x] Create folder structure: model/, util/, main/
+- [x] Create model/Student.java
+- [x] Create model/Subject.java
+- [x] Create util/GradeCalculator.java
+- [x] Create util/Finance.java
+- [x] Create util/DataStore.java
+- [x] Create main/Main.java
+- [ ] Create README.md
